@@ -1,0 +1,2 @@
+# Trendy-Living-SA---Excel-Data-Cleaning-Sales-Dashboard-
+This project showcases an end-to-end sales data analysis for Trendy Living SA, a South African retailer specializing in homeware, electronics, and furniture products.  The objective was to transform a messy raw sales export into a clean, analysis-ready dataset and develop interactive Excel dashboards that provide actionable business insights.
